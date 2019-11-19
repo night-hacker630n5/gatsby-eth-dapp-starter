@@ -6,7 +6,7 @@ import { GLOBALS } from '../utils/globals';
 
 class MetamaskWallet extends IWalletBase {
     constructor(site, store) {
-        super(GLOBALS.WALLET_TYPE_FORTMATIC, site, store);
+        super(GLOBALS.WALLET_TYPE_METAMASK, site, store);
     }
 
     static isEnabled() {
